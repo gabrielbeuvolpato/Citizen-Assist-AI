@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "categoria": "Saúde",
+    "titulo": "Fazer o Cartão Nacional de Saúde (Cartão SUS)",
+    "palavras_chave": ["cartao sus", "cartao do sus", "sus", "cns"],
+    "resposta": "Pode ser feito em uma UBS ou no app Meu SUS Digital.",
+    "documentos": ["Documento com foto", "CPF"],
+    "onde": "Qualquer UBS ou aplicativo Meu SUS Digital",
+    "fonte": "https://www.gov.br/saude",
+    "verificado_em": "2026-11-05"
+  },
+  {
+    "id": 2,
+    "categoria": "Saúde",
+    "titulo": "Agendamento de Vacinação",
+    "palavras_chave": ["vacinacao", "vacina", "imunizacao", "posto de saude"],
+    "resposta": "A vacinação de rotina ocorre nas Unidades Básicas de Saúde mediante apresentação de documento e carteirinha.",
+    "documentos": ["Documento com foto", "Cartão de Vacina"],
+    "onde": "Unidade Básica de Saúde (UBS) mais próxima",
+    "fonte": "https://www.gov.br/saude",
+    "verificado_em": "2026-11-05"
+  },
+  {
+    "id": 3,
+    "categoria": "Saúde",
+    "titulo": "Retirada de Medicamentos Gratuitos (Farmácia Popular)",
+    "palavras_chave": ["remedio", "medicamento", "farmacia popular", "gratuito"],
+    "resposta": "Para retirar remédios pelo Farmácia Popular, é preciso receita médica válida, documento de identidade e CPF.",
+    "documentos": ["Receita médica válida", "Documento com foto", "CPF"],
+    "onde": "Farmácias credenciadas ao programa Farmácia Popular",
+    "fonte": "https://www.gov.br/saude",
+    "verificado_em": "2026-11-05"
+  },
+  {
+    "id": 4,
+    "categoria": "Documentação",
+    "titulo": "Emissão da Carteira de Identidade Nacional (CIN)",
+    "palavras_chave": ["rg", "identidade", "carteira de identidade", "cin"],
+    "resposta": "A nova CIN pode ser emitida nos postos de atendimento de identificação civil do seu estado.",
+    "documentos": ["Certidão de Nascimento ou Casamento original", "CPF"],
+    "onde": "Postos de atendimento estadual (Poupatempo ou equivalente)",
+    "fonte": "https://www.gov.br/mj",
+    "verificado_em": "2026-11-05"
+  },
+  {
+    "id": 5,
+    "categoria": "Documentação",
+    "titulo": "Emissão do CPF (Cadastro de Pessoas Físicas)",
+    "palavras_chave": ["cpf", "cadastro de pessoas fisicas", "receita federal", "regularizar cpf"],
+    "resposta": "A inscrição no CPF pode ser feita pela internet nos sites oficiais da Receita Federal ou em entidades conveniadas.",
+    "documentos": ["Documento de identificação com foto", "Título de eleitor (se houver)"],
+    "onde": "Site da Receita Federal ou agências conveniadas (Correios, Banco do Brasil)",
+    "fonte": "https://www.gov.br/receitafederal",
+    "verificado_em": "2026-11-05"
+  },
+  {
+    "id": 6,
+    "categoria": "Documentação",
+    "titulo": "Emissão do Título de Eleitor",
+    "palavras_chave": ["titulo", "eleitor", "eleicoes", "justica eleitoral"],
+    "resposta": "O alistamento eleitoral pode ser feito online através do portal do Tribunal Superior Eleitoral (TSE) no sistema Título Net.",
+    "documentos": ["Documento oficial de identidade", "Comprovante de residência"],
+    "onde": "Portal do TSE na internet ou Cartório Eleitoral",
+    "fonte": "https://www.tse.jus.br",
+    "verificado_em": "2026-11-05"
+  },
+  {
+    "id": 7,
+    "categoria": "Trabalho",
+    "titulo": "Emissão da Carteira de Trabalho Digital",
+    "palavras_chave": ["carteira de trabalho", "ctps", "trabalho digital", "emprego"],
+    "resposta": "A Carteira de Trabalho Digital é emitida automaticamente para quem possui CPF. Basta baixar o aplicativo ou acessar via gov.br.",
+    "documentos": ["Número do CPF", "Conta cadastrada no portal gov.br"],
+    "onde": "Aplicativo Carteira de Trabalho Digital ou Portal Gov.br",
+    "fonte": "https://www.gov.br/trabalho",
+    "verificado_em": "2026-11-05"
+  },
+  {
+    "id": 8,
+    "categoria": "Trabalho",
+    "titulo": "Solicitação do Seguro-Desemprego",
+    "palavras_chave": ["seguro desemprego", "desemprego", "auxilio", "dispensa"],
+    "resposta": "O benefício pode ser requerido após a demissão sem justa causa pelo portal gov.br ou aplicativo da Carteira de Trabalho.",
+    "documentos": ["Requerimento do Seguro-Desemprego (com código)", "CPF"],
+    "onde": "Aplicativo Carteira de Trabalho Digital ou Portal Gov.br",
+    "fonte": "https://www.gov.br/trabalho",
+    "verificado_em": "2026-11-05"
+  },
+  {
+    "id": 9,
+    "categoria": "Trabalho",
+    "titulo": "Acesso ao Saque do FGTS",
+    "palavras_chave": ["fgts", "saque fgts", "fundo de garantia", "caixa"],
+    "resposta": "O saque do FGTS pode ser solicitado nas modalidades permitidas (como demissão sem justa causa) diretamente pelo aplicativo do FGTS.",
+    "documentos": ["Documento de identidade", "CPF", "Termo de rescisão (se aplicável)"],
+    "onde": "Aplicativo FGTS da Caixa Econômica Federal",
+    "fonte": "https://www.caixa.gov.br",
+    "verificado_em": "2026-11-05"
+  },
+  {
+    "id": 10,
+    "categoria": "Documentação",
+    "titulo": "Emissão de Passaporte Comum",
+    "palavras_chave": ["passaporte", "viagem", "policia federal", "exterior"],
+    "resposta": "O pedido de passaporte é iniciado no site da Polícia Federal com o preenchimento do formulário e pagamento da taxa de emissão (GRU).",
+    "documentos": ["Documento de identidade", "CPF", "Título de eleitor com comprovação de votação"],
+    "onde": "Posto de atendimento da Polícia Federal (após agendamento online)",
+    "fonte": "https://www.gov.br/pf",
+    "verificado_em": "2026-11-05"
+  }
+]

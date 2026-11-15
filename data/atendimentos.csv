@@ -1,0 +1,12 @@
+data,origem,pergunta,id_orientacao,encontrou,ajudou,tentativas,tempo,facilidade
+2026-11-15 18:20:02,pergunta,oi,,False,True,1,11.4,
+2026-11-15 18:20:24,categoria,Navegação: Saúde -> Fazer o Cartão Nacional de Saúde (Cartão SUS),1,True,True,1,8.3,
+2026-11-15 18:20:29,categoria,Navegação: Saúde -> Fazer o Cartão Nacional de Saúde (Cartão SUS),1,True,True,1,1.6,
+2026-11-15 18:20:32,categoria,Navegação: Saúde -> Retirada de Medicamentos Gratuitos (Farmácia Popular),3,True,True,1,1.0,
+2026-11-15 18:20:46,categoria,Navegação: Documentação -> Emissão da Carteira de Identidade Nacional (CIN),4,True,True,1,1.5,
+2026-11-15 18:20:48,categoria,Navegação: Documentação -> Emissão do CPF (Cadastro de Pessoas Físicas),5,True,True,1,0.9,
+2026-11-15 18:20:54,categoria,Navegação: Documentação -> Emissão do Título de Eleitor,6,True,True,1,2.3,
+2026-11-15 18:20:58,categoria,Navegação: Documentação -> Emissão de Passaporte Comum,10,True,True,1,2.1,
+2026-11-15 18:21:06,categoria,Navegação: Trabalho -> Emissão da Carteira de Trabalho Digital,7,True,True,1,1.8,
+2026-11-15 18:21:15,categoria,Navegação: Trabalho -> Solicitação do Seguro-Desemprego,8,True,True,1,1.4,
+2026-11-15 18:21:25,categoria,Navegação: Trabalho -> Acesso ao Saque do FGTS,9,True,True,1,7.4,5
