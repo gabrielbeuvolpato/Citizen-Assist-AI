@@ -82,6 +82,3 @@ Proteção de Dados Pessoais: O sistema nunca solicita nome, CPF, telefone ou e-
 
 Limitação técnica da busca: Como o motor de busca opera estritamente por correspondência léxica e palavras-chave pré-cadastradas no JSON (sem processamento de linguagem natural generativo), perguntas com erros graves de ortografia ou sinônimos não mapeados podem não atingir a pontuação mínima de confiança.
 
-🎥 Vídeo Técnico de Demonstração
-
-Link no YouTube (Não Listado): [Inserir o link do vídeo técnico aqui]
