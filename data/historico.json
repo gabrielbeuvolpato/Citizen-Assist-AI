@@ -119,5 +119,159 @@
         "tentativas": 1,
         "tempo": 7.4,
         "facilidade": null
+    },
+    {
+        "data": "2026-11-15 18:45:31",
+        "origem": "pergunta",
+        "pergunta": "alo",
+        "id_orientacao": null,
+        "encontrou": false,
+        "ajudou": true,
+        "tentativas": 1,
+        "tempo": 13.5,
+        "facilidade": null
+    },
+    {
+        "data": "2026-11-15 18:46:01",
+        "origem": "categoria",
+        "pergunta": "Navegação: Documentação -> Emissão da Carteira de Identidade Nacional (CIN)",
+        "id_orientacao": 4,
+        "encontrou": true,
+        "ajudou": true,
+        "tentativas": 1,
+        "tempo": 11.2,
+        "facilidade": null
+    },
+    {
+        "data": "2026-11-15 18:46:12",
+        "origem": "categoria",
+        "pergunta": "Navegação: Saúde -> Agendamento de Vacinação",
+        "id_orientacao": 2,
+        "encontrou": true,
+        "ajudou": true,
+        "tentativas": 1,
+        "tempo": 3.7,
+        "facilidade": null
+    },
+    {
+        "data": "2026-11-15 18:46:17",
+        "origem": "categoria",
+        "pergunta": "Navegação: Saúde -> Retirada de Medicamentos Gratuitos (Farmácia Popular)",
+        "id_orientacao": 3,
+        "encontrou": true,
+        "ajudou": true,
+        "tentativas": 1,
+        "tempo": 2.2,
+        "facilidade": null
+    },
+    {
+        "data": "2026-11-15 18:46:33",
+        "origem": "categoria",
+        "pergunta": "Navegação: Trabalho -> Emissão da Carteira de Trabalho Digital",
+        "id_orientacao": 7,
+        "encontrou": true,
+        "ajudou": true,
+        "tentativas": 1,
+        "tempo": 6.4,
+        "facilidade": null
+    },
+    {
+        "data": "2026-11-15 18:54:36",
+        "origem": "pergunta",
+        "pergunta": "Cartao Sus",
+        "id_orientacao": 1,
+        "encontrou": true,
+        "ajudou": true,
+        "tentativas": 1,
+        "tempo": 12.9,
+        "facilidade": null
+    },
+    {
+        "data": "2026-11-15 18:55:05",
+        "origem": "categoria",
+        "pergunta": "Navegação: Documentação -> Emissão da Carteira de Identidade Nacional (CIN)",
+        "id_orientacao": 4,
+        "encontrou": true,
+        "ajudou": true,
+        "tentativas": 1,
+        "tempo": 3.4,
+        "facilidade": null
+    },
+    {
+        "data": "2026-11-15 18:55:29",
+        "origem": "categoria",
+        "pergunta": "Navegação: Saúde -> Agendamento de Vacinação",
+        "id_orientacao": 2,
+        "encontrou": true,
+        "ajudou": true,
+        "tentativas": 1,
+        "tempo": 8.7,
+        "facilidade": null
+    },
+    {
+        "data": "2026-11-15 18:57:26",
+        "origem": "pergunta",
+        "pergunta": "FGTS",
+        "id_orientacao": 9,
+        "encontrou": true,
+        "ajudou": true,
+        "tentativas": 1,
+        "tempo": 11.3,
+        "facilidade": null
+    },
+    {
+        "data": "2026-11-15 19:04:48",
+        "origem": "pergunta",
+        "pergunta": "FGTS",
+        "id_orientacao": 9,
+        "encontrou": true,
+        "ajudou": true,
+        "tentativas": 1,
+        "tempo": 16.4,
+        "facilidade": null
+    },
+    {
+        "data": "2026-11-15 19:05:12",
+        "origem": "pergunta",
+        "pergunta": "matematica",
+        "id_orientacao": null,
+        "encontrou": false,
+        "ajudou": false,
+        "tentativas": 1,
+        "tempo": 21.1,
+        "facilidade": null
+    },
+    {
+        "data": "2026-11-15 19:05:31",
+        "origem": "categoria",
+        "pergunta": "Navegação: Documentação -> Emissão da Carteira de Identidade Nacional (CIN)",
+        "id_orientacao": 4,
+        "encontrou": true,
+        "ajudou": true,
+        "tentativas": 1,
+        "tempo": 3.9,
+        "facilidade": null
+    },
+    {
+        "data": "2026-11-15 19:05:48",
+        "origem": "categoria",
+        "pergunta": "Navegação: Saúde -> Agendamento de Vacinação",
+        "id_orientacao": 2,
+        "encontrou": true,
+        "ajudou": true,
+        "tentativas": 1,
+        "tempo": 2.4,
+        "facilidade": null
+    },
+    {
+        "data": "2026-11-15 19:06:00",
+        "origem": "categoria",
+        "pergunta": "Navegação: Trabalho -> Emissão da Carteira de Trabalho Digital",
+        "id_orientacao": 7,
+        "encontrou": true,
+        "ajudou": true,
+        "tentativas": 1,
+        "tempo": 1.4,
+        "facilidade": null
     }
 ]
