@@ -5,7 +5,7 @@ Citizen Assist AI — Assistente Digital de Orientação ao Cidadão
 
 Projeto desenvolvido para a Global Solution 2026.2 (Desafio CitizenTech) na disciplina de Pensamento Computacional e Automação com Python — FIAP.
 
-Integrantes da Equipe
+Integrante da Equipe
 
 Nome Completo: Gabriel Beu Volpato— RM: 563008
 
